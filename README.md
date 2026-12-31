@@ -15,7 +15,6 @@ File Pattern	Tempo Range	Step	Count
 catjam_{bpm}.mp4
 	70 BPM – 180 BPM	5 BPM	23 files
 
-📦 Included Assetsالتصدير إلى "جداول بيانات Google"
 
 🚀 Quick Setup
 

@@ -14,7 +14,7 @@ Each video is 384×384, 20 fps and at most 9 seconds long.
 
 ## Setup
 
-1. In Mystify, open **Settings → Extensions → Add extension** and choose `cat-jam.js`.
+1. In Mystify, open **Settings → Extensions → Add extension** and choose `cat-dancing.js`.
 2. Turn it on.
 3. Turn off **Animated Covers** if you use it, because both use the cover video.
 
